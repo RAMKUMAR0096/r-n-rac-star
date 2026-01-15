@@ -73,11 +73,12 @@ const StackNavigator = () => {
     return (
         <NavigationContainer>
             <Stack.Navigator>
+                <Stack.Screen name="Main" component={ButtomTabs} options={{ headerShown: false }} />
                 {/* <Stack.Screen name="Home" component={HomeScreen} options={{ headerShown: false }} /> */}
                 {/* <Stack.Screen name="Explore" component={ExploreScreen} options={{ headerShown: false }} /> */}
-                {/* <Stack.Screen name="Detail" component={DetailScreen} options={{ headerShown: false }} /> */}
+                <Stack.Screen name="Detail" component={DetailScreen} options={{ headerShown: false }} />
                 {/* <Stack.Screen name="Search" component={SearchScreen} options={{ headerShown: false }} /> */}
-                <Stack.Screen name="Main" component={ButtomTabs} options={{ headerShown: false }} />
+
             </Stack.Navigator>
         </NavigationContainer>
     )
