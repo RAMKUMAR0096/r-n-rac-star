@@ -10,7 +10,7 @@ const Card = ({data,trending,index}) => {
 
     const imageURL = useSelector(state => state.racstarData.imageURL)
   return (
-    <Pressable onPress={()=>navigation.navigate("Detail",{id:data?.id,type:data?.media_type})} className='w-full min-w-[230px] max-w-[230px] rounded h-80 relative overflow-hidden'>
+    <Pressable key={index} onPress={()=>navigation.navigate("Detail",{id:data?.id,type:data?.media_type})} className='w-full min-w-[230px] max-w-[230px] rounded h-80 relative overflow-hidden'>
       <Image 
         source={{uri : imageURL + data?.poster_path}}
         className='w-full h-full'

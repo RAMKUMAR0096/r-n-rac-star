@@ -77,6 +77,7 @@ const StackNavigator = () => {
                 {/* <Stack.Screen name="Home" component={HomeScreen} options={{ headerShown: false }} /> */}
                 {/* <Stack.Screen name="Explore" component={ExploreScreen} options={{ headerShown: false }} /> */}
                 <Stack.Screen name="Detail" component={DetailScreen} options={{ headerShown: false }} />
+                {/* <Stack.Screen name="TV" component={TelevisionScreen} options={{ headerShown: false }} /> */}
                 {/* <Stack.Screen name="Search" component={SearchScreen} options={{ headerShown: false }} /> */}
 
             </Stack.Navigator>
