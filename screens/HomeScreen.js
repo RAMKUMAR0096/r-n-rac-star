@@ -55,11 +55,11 @@ const HomeScreen = () => {
       <Header />
       <ScrollView style={{backgroundColor:"black"}} className='bg-black w-full h-full' showsVerticalScrollIndicator={false}>
         <BannerHome />
-        <HorizontalScrollCard data={trendingMovie} heading={"Trending Show"} trending={true} />
-        <HorizontalScrollCard data={nowPlayingData} heading={"Now Playing"} />
-        <HorizontalScrollCard data={topRatedData} heading={"Top Rated"} />
-        <HorizontalScrollCard data={popularShowData} heading={"Popular Show"} />
-        <HorizontalScrollCard data={onTheAirData} heading={"On The Air"} />
+        <HorizontalScrollCard data={trendingMovie} heading={"Trending Show"} trending={true} media_type={"movie"} />
+        <HorizontalScrollCard data={nowPlayingData} heading={"Now Playing"} media_type={"movie"}/>
+        <HorizontalScrollCard data={topRatedData} heading={"Top Rated"} media_type={"movie"}/>
+        <HorizontalScrollCard data={popularShowData} heading={"Popular Show"} media_type={"tv"}/>
+        <HorizontalScrollCard data={onTheAirData} heading={"On The Air"} media_type={"tv"}/>
 
         <View className='top-20'>
           <Footer />
