@@ -20,10 +20,11 @@ const HomeScreen = () => {
   const {data : onTheAirData}=useFetch('/tv/on_the_air');
 
   const fetchTrendingData = async () => {
-    try {
+    try { 
       const response = await axios.get('/trending/all/week');
       dispatch(setBannerData(response.data.results))
     } catch (error) {
+      console.log("hellogg")
       console.log("eror", error)
     }
   }
@@ -41,7 +42,7 @@ const HomeScreen = () => {
   useEffect(() => {
     if (hasFetched.current) return;
     hasFetched.current = true;
-
+     
     fetchTrendingData();
     fetchConfiguration();
   }, []);
